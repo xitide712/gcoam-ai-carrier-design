@@ -1,0 +1,14 @@
+{
+  "completed_utc": "2026-10-04T14:58:10.431716+00:00",
+  "jobs": 34,
+  "nominal_candidates": 6,
+  "grid_comparison_rows": 24,
+  "perturbation_jobs": 24,
+  "all_converged": true,
+  "all_nonnegative": true,
+  "maximum_relative_residual": 9.99342919232786e-09,
+  "maximum_iterations": 2110,
+  "runtime_seconds": 153.03326296806335,
+  "external_validation_destination": "D:\\wxchat\\xwechat_files\\wxid_6wwb6hhnqzbp22_4cb7\\msg\\file\\2026-10\\AIGCOAM\\project\\src\\GCOAM_外部验证与闭环更新\\data\\final_pareto_v2_nominal_results.csv",
+  "training_data_unchanged": true
+}

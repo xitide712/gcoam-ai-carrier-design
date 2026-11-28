@@ -1,0 +1,11 @@
+{
+  "run_utc": "2026-09-27T02:52:10.337959+00:00",
+  "model": "GCOAM_2D_periodic_representative_cell_v1",
+  "grid_n": 400,
+  "dx_um": 0.05,
+  "cell_um": 20.0,
+  "source_area_fraction": 0.0012,
+  "max_cell_mean_relative_error": 1.897630400045916e-14,
+  "minimum_computed_concentration": 0.0,
+  "interpretation": "Cell-average source is calibrated; single-particle absolute flux remains non-identifiable without particle concentration."
+}

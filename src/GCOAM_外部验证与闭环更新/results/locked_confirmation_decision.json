@@ -1,0 +1,51 @@
+{
+  "decision": "ACCEPT_UPDATED_MODEL",
+  "confirmation_points": 6,
+  "updated_failed_metrics": 0,
+  "updated_active_learning_triggers": 0,
+  "comparison": {
+    "H_AUC_mean_mM_h": {
+      "old_mae": 0.00028006934431573676,
+      "new_mae": 0.00012034496983521756,
+      "mae_change_percent": -57.030295432995906,
+      "old_pass_count": 6,
+      "new_pass_count": 6
+    },
+    "H_AUC_max_mM_h": {
+      "old_mae": 0.00036433153823089287,
+      "new_mae": 0.00010799642163909452,
+      "mae_change_percent": -70.3576522187732,
+      "old_pass_count": 6,
+      "new_pass_count": 6
+    },
+    "H_relative50_coverage": {
+      "old_mae": 0.023781914493691585,
+      "new_mae": 0.01049472928157319,
+      "mae_change_percent": -55.870965374309826,
+      "old_pass_count": 6,
+      "new_pass_count": 6
+    },
+    "O2_mean_after_mM": {
+      "old_mae": 0.020082686083227386,
+      "new_mae": 0.0025920120254376102,
+      "mae_change_percent": -87.09330009593486,
+      "old_pass_count": 6,
+      "new_pass_count": 6
+    },
+    "hypoxia_relief_points": {
+      "old_mae": 0.18007016175880364,
+      "new_mae": 0.03056294551130549,
+      "mae_change_percent": -83.02720161253409,
+      "old_pass_count": 0,
+      "new_pass_count": 6
+    },
+    "glucose_at_carrier_mM": {
+      "old_mae": 0.02184363999823861,
+      "new_mae": 0.020130024372751205,
+      "mae_change_percent": -7.844917905740921,
+      "old_pass_count": 6,
+      "new_pass_count": 6
+    }
+  },
+  "confirmation_excluded_from_training": true
+}

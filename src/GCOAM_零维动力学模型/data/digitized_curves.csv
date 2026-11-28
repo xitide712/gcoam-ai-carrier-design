@@ -1,0 +1,63 @@
+dataset,figure,group,observable,time,time_unit,value,value_unit,digitization_note
+H2O2_pH7,4.10A,pH 7,H2O2,0,h,0,mM,Digitized from paper figure
+H2O2_pH7,4.10A,pH 7,H2O2,2,h,0.08,mM,Digitized from paper figure
+H2O2_pH7,4.10A,pH 7,H2O2,4,h,0.18,mM,Digitized from paper figure
+H2O2_pH7,4.10A,pH 7,H2O2,6,h,0.33,mM,Digitized from paper figure
+H2O2_pH7,4.10A,pH 7,H2O2,8,h,0.42,mM,Digitized from paper figure
+H2O2_pH7,4.10A,pH 7,H2O2,10,h,0.50,mM,Digitized from paper figure
+H2O2_pH7,4.10A,pH 7,H2O2,12,h,0.57,mM,Digitized from paper figure
+H2O2_pH6,4.10A,pH 6,H2O2,0,h,0,mM,Digitized from paper figure
+H2O2_pH6,4.10A,pH 6,H2O2,2,h,0.89,mM,Digitized from paper figure
+H2O2_pH6,4.10A,pH 6,H2O2,4,h,1.49,mM,Digitized from paper figure
+H2O2_pH6,4.10A,pH 6,H2O2,6,h,1.87,mM,Digitized from paper figure
+H2O2_pH6,4.10A,pH 6,H2O2,8,h,2.12,mM,Digitized from paper figure
+H2O2_pH6,4.10A,pH 6,H2O2,10,h,2.23,mM,Digitized from paper figure
+H2O2_pH6,4.10A,pH 6,H2O2,12,h,2.32,mM,Digitized from paper figure
+H2O2_pH5,4.10A,pH 5,H2O2,0,h,0,mM,Digitized from paper figure
+H2O2_pH5,4.10A,pH 5,H2O2,2,h,1.75,mM,Digitized from paper figure
+H2O2_pH5,4.10A,pH 5,H2O2,4,h,2.42,mM,Digitized from paper figure
+H2O2_pH5,4.10A,pH 5,H2O2,6,h,3.02,mM,Digitized from paper figure
+H2O2_pH5,4.10A,pH 5,H2O2,8,h,3.48,mM,Digitized from paper figure
+H2O2_pH5,4.10A,pH 5,H2O2,10,h,3.90,mM,Digitized from paper figure
+H2O2_pH5,4.10A,pH 5,H2O2,12,h,4.10,mM,Digitized from paper figure
+H2O2_pH4,4.10A,pH 4,H2O2,0,h,0,mM,Digitized from paper figure
+H2O2_pH4,4.10A,pH 4,H2O2,2,h,2.68,mM,Digitized from paper figure
+H2O2_pH4,4.10A,pH 4,H2O2,4,h,3.78,mM,Digitized from paper figure
+H2O2_pH4,4.10A,pH 4,H2O2,6,h,4.35,mM,Digitized from paper figure
+H2O2_pH4,4.10A,pH 4,H2O2,8,h,4.80,mM,Digitized from paper figure
+H2O2_pH4,4.10A,pH 4,H2O2,10,h,5.22,mM,Digitized from paper figure
+H2O2_pH4,4.10A,pH 4,H2O2,12,h,5.56,mM,Digitized from paper figure
+O2_GCO,4.10B,GCO@AM,Delta O2,0,min,0,mg/L,Digitized from paper figure
+O2_GCO,4.10B,GCO@AM,Delta O2,5,min,1.20,mg/L,Digitized from paper figure
+O2_GCO,4.10B,GCO@AM,Delta O2,10,min,2.65,mg/L,Digitized from paper figure
+O2_GCO,4.10B,GCO@AM,Delta O2,15,min,4.32,mg/L,Digitized from paper figure
+O2_GCO,4.10B,GCO@AM,Delta O2,20,min,5.25,mg/L,Digitized from paper figure
+O2_GCO,4.10B,GCO@AM,Delta O2,25,min,5.75,mg/L,Digitized from paper figure
+O2_GCO,4.10B,GCO@AM,Delta O2,30,min,5.82,mg/L,Digitized value; paper text anchor is 5.9 mg/L at 30 min
+Gluconate_G,4.11A,G@AM,D-Gluconate,0,h,0,mM,Digitized from paper figure
+Gluconate_G,4.11A,G@AM,D-Gluconate,0.5,h,4.4,mM,Digitized from paper figure
+Gluconate_G,4.11A,G@AM,D-Gluconate,1,h,8.0,mM,Digitized from paper figure
+Gluconate_G,4.11A,G@AM,D-Gluconate,1.5,h,11.4,mM,Digitized from paper figure
+Gluconate_G,4.11A,G@AM,D-Gluconate,2,h,13.8,mM,Digitized from paper figure
+Gluconate_G,4.11A,G@AM,D-Gluconate,2.5,h,15.9,mM,Digitized from paper figure
+Gluconate_G,4.11A,G@AM,D-Gluconate,3,h,17.1,mM,Digitized from paper figure
+Gluconate_G,4.11A,G@AM,D-Gluconate,3.5,h,18.0,mM,Digitized from paper figure
+Gluconate_G,4.11A,G@AM,D-Gluconate,4,h,18.4,mM,Digitized from paper figure
+Gluconate_GC,4.11A,GC@AM,D-Gluconate,0,h,0,mM,Digitized from paper figure
+Gluconate_GC,4.11A,GC@AM,D-Gluconate,0.5,h,6.1,mM,Digitized from paper figure
+Gluconate_GC,4.11A,GC@AM,D-Gluconate,1,h,10.7,mM,Digitized from paper figure
+Gluconate_GC,4.11A,GC@AM,D-Gluconate,1.5,h,13.9,mM,Digitized from paper figure
+Gluconate_GC,4.11A,GC@AM,D-Gluconate,2,h,16.3,mM,Digitized from paper figure
+Gluconate_GC,4.11A,GC@AM,D-Gluconate,2.5,h,17.4,mM,Digitized from paper figure
+Gluconate_GC,4.11A,GC@AM,D-Gluconate,3,h,17.9,mM,Digitized from paper figure
+Gluconate_GC,4.11A,GC@AM,D-Gluconate,3.5,h,18.2,mM,Digitized from paper figure
+Gluconate_GC,4.11A,GC@AM,D-Gluconate,4,h,18.4,mM,Digitized from paper figure
+Gluconate_GCO,4.11A,GCO@AM,D-Gluconate,0,h,0,mM,Digitized from paper figure
+Gluconate_GCO,4.11A,GCO@AM,D-Gluconate,0.5,h,9.3,mM,Digitized from paper figure
+Gluconate_GCO,4.11A,GCO@AM,D-Gluconate,1,h,14.2,mM,Digitized from paper figure
+Gluconate_GCO,4.11A,GCO@AM,D-Gluconate,1.5,h,17.0,mM,Digitized from paper figure
+Gluconate_GCO,4.11A,GCO@AM,D-Gluconate,2,h,17.5,mM,Digitized from paper figure
+Gluconate_GCO,4.11A,GCO@AM,D-Gluconate,2.5,h,17.9,mM,Digitized from paper figure
+Gluconate_GCO,4.11A,GCO@AM,D-Gluconate,3,h,18.0,mM,Digitized from paper figure
+Gluconate_GCO,4.11A,GCO@AM,D-Gluconate,3.5,h,18.2,mM,Digitized from paper figure
+Gluconate_GCO,4.11A,GCO@AM,D-Gluconate,4,h,18.3,mM,Digitized from paper figure

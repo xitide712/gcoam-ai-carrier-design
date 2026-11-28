@@ -1,0 +1,12 @@
+substrate,substrate_concentration_mM,enzyme,enzyme_concentration,condition_temperature_C,condition_pH,medium,delta_abs_rep1,delta_abs_rep2,delta_abs_rep3,delta_abs_mean,delta_abs_sd,source
+glucose,0,GOx,100 U/mL,25,6,water,0.022,0.024,0.024,0.023333,0.001155,补充数据.xlsx
+glucose,1,GOx,100 U/mL,25,6,water,0.047,0.046,0.046,0.046333,0.000577,补充数据.xlsx
+glucose,2.5,GOx,100 U/mL,25,6,water,0.090,0.091,0.091,0.090667,0.000577,补充数据.xlsx
+glucose,7.5,GOx,100 U/mL,25,6,water,0.109,0.110,0.109,0.109333,0.000577,补充数据.xlsx
+glucose,12.5,GOx,100 U/mL,25,6,water,0.128,0.128,0.127,0.127667,0.000577,补充数据.xlsx
+glucose,15,GOx,100 U/mL,25,6,water,0.138,0.137,0.136,0.137000,0.001000,补充数据.xlsx
+glucose,20,GOx,100 U/mL,25,6,water,0.152,0.151,0.149,0.150667,0.001528,补充数据.xlsx
+fit_parameter,Km,GOx,1.94823 mM,25,6,water,,,,,,补充数据.xlsx;SE=0.48268 mM
+fit_parameter,Vmax,GOx,0.14797 unknown_rate_unit,25,6,water,,,,,,补充数据.xlsx;SE=0.00977；缺少吸光系数/光程/反应时间定义，暂不可直接换算浓度速率
+loading_rate,GOx,GOx,0.06 unknown_basis,25,6,water,,,,,,补充数据.xlsx;缺少质量或活力基准
+loading_rate,CAT,CAT,0.055 unknown_basis,25,6,water,,,,,,补充数据.xlsx;缺少质量或活力基准

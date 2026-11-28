@@ -1,0 +1,7 @@
+﻿target,raw_95_coverage,calibration_multiplier,calibrated_empirical_coverage,note
+H_AUC_mean_mM_h,0.951048951048951,1.902726233949529,0.951048951048951,OOF empirical calibration; not an independent external validation
+H_AUC_max_mM_h,0.9230769230769231,2.379030951164449,0.951048951048951,OOF empirical calibration; not an independent external validation
+H_relative50_coverage,0.9125874125874126,2.5204854199978475,0.951048951048951,OOF empirical calibration; not an independent external validation
+O2_mean_after_mM,0.965034965034965,1.8262058740223768,0.9475524475524476,OOF empirical calibration; not an independent external validation
+hypoxia_relief_points,0.951048951048951,1.9358708882186884,0.951048951048951,OOF empirical calibration; not an independent external validation
+glucose_at_carrier_mM,0.8951048951048951,2.8583085752108137,0.951048951048951,OOF empirical calibration; not an independent external validation

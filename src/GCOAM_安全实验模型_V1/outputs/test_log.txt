@@ -1,0 +1,9 @@
+test_clip (test_safety_model.TestSafetyModel) ... ok
+test_direct_csv_values_match_processed_tables (test_safety_model.TestSafetyModel) ... ok
+test_js_identity (test_safety_model.TestSafetyModel) ... ok
+test_source_registry_covers_processed_sources (test_safety_model.TestSafetyModel) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.017s
+
+OK

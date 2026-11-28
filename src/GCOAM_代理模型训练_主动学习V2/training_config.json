@@ -1,0 +1,18 @@
+{
+  "model_name": "GCOAM_surrogate_active_learning_286_v3",
+  "random_seed": 20260912,
+  "cross_validation": {"folds": 5, "shuffle": true},
+  "gp": {"hyperparameter_candidates_per_fold": 32, "final_candidates": 64},
+  "random_forest": {"trees_per_fold": 160, "final_trees": 320, "max_depth": 12, "minimum_leaf": 3, "features_per_split": 4, "threshold_candidates": 13},
+  "xgboost": {"implementation": "official xgboost", "outer_folds": 5, "inner_validation_fraction": 0.2, "candidate_count": 8, "early_stopping_rounds": 45, "maximum_boost_rounds": 700},
+  "log10_inputs": ["effective_source_multiplier", "H2O2_decay_s_1", "O2_consumption_s_1", "glucose_consumption_s_1"],
+  "inputs": ["biofilm_thickness_um", "carrier_depth_fraction", "effective_source_multiplier", "H2O2_diffusion_ratio", "O2_diffusion_ratio", "glucose_diffusion_ratio", "H2O2_decay_s_1", "O2_consumption_s_1", "glucose_consumption_s_1", "GOx_activity_multiplier"],
+  "targets": {
+    "H_AUC_mean_mM_h": {"transform": "log10"},
+    "H_AUC_max_mM_h": {"transform": "log10"},
+    "H_relative50_coverage": {"transform": "logit"},
+    "O2_mean_after_mM": {"transform": "log10"},
+    "hypoxia_relief_points": {"transform": "asinh", "scale": 0.01},
+    "glucose_at_carrier_mM": {"transform": "identity"}
+  }
+}

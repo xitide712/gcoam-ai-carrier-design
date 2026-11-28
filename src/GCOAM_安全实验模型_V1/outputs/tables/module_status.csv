@@ -1,0 +1,5 @@
+﻿module_id,module,status,hard_gate_result,evidence_note,source_id
+S1,Hemolysis,trained_descriptive,True,direct_origin_csv,SRC-S14
+S2,MTT,trained_descriptive,True,direct_origin_csv,SRC-S13
+S3,Flow quadrants,descriptive_only,,semantics_and_replicates_missing,SRC-S07;SRC-S08;SRC-S09;SRC-S10
+S4,Inflammation,trained_descriptive,,preview_transcription_n3,SRC-S03;SRC-S04;SRC-S05;SRC-S06

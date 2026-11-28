@@ -1,0 +1,2 @@
+candidate_id,inside_applicability_domain,o2_lower95_mM,glucose_lower95_mM,mc_pass_probability,viability_lower_pct,hemolysis_upper_pct,hemolysis_source_bound,apoptosis_pct,histology_no_abnormality,ros_quantitatively_bounded,evidence_scope
+NEW_CANDIDATE,,,,,,,,,,,candidate_specific_or_platform

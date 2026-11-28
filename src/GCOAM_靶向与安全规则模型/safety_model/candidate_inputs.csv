@@ -1,0 +1,7 @@
+candidate_id,inside_applicability_domain,o2_lower95_mM,glucose_lower95_mM,mc_pass_probability,viability_lower_pct,hemolysis_upper_pct,hemolysis_source_bound,apoptosis_pct,histology_no_abnormality,ros_quantitatively_bounded,evidence_scope
+BAL-01,1,0.6858447315,10.6082054975,1.00,94.01783,3.50819,=,3.85,1,0,platform_transfer_pending
+EFF-02,1,7.2877794220,9.8930675286,1.00,94.01783,3.50819,=,3.85,1,0,platform_transfer_pending
+COV-03,1,5.1873245709,9.8846562283,1.00,94.01783,3.50819,=,3.85,1,0,platform_transfer_pending
+OXY-04,1,2.1581041696,9.2418665342,1.00,94.01783,3.50819,=,3.85,1,0,platform_transfer_pending
+LOW-05,1,0.1171218155,9.6210086846,0.88,94.01783,3.50819,=,3.85,1,0,platform_transfer_pending
+UNI-06,1,1.7337629061,11.2117088224,1.00,94.01783,3.50819,=,3.85,1,0,platform_transfer_pending

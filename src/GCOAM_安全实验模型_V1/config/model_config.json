@@ -1,0 +1,13 @@
+{
+  "random_seed": 20260916,
+  "bootstrap_iterations": 5000,
+  "hemolysis_threshold_pct": 5.0,
+  "viability_threshold_pct": 80.0,
+  "weights": {
+    "hemolysis": 0.3,
+    "mtt": 0.3,
+    "inflammation": 0.25,
+    "flow": 0.15
+  },
+  "weight_sensitivity_concentration": 40
+}

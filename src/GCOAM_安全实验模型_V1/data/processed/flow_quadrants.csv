@@ -1,0 +1,5 @@
+﻿source_id,group,q1_pct,q2_pct,q3_pct,q4_pct,source_locator,extraction_method,quality_flag
+SRC-S07,C,0.93,1.41,0.74,96.9,C.pdf quadrant labels,direct_pdf_text_extraction,DESCRIPTIVE_ONLY_QUADRANT_SEMANTICS_AND_REPLICATES_MISSING
+SRC-S08,GC,1.27,18.4,1.53,78.8,GC.pdf quadrant labels,direct_pdf_text_extraction,DESCRIPTIVE_ONLY_QUADRANT_SEMANTICS_AND_REPLICATES_MISSING
+SRC-S09,GCO,0.93,2.92,0.68,95.5,GCO.pdf quadrant labels,direct_pdf_text_extraction,DESCRIPTIVE_ONLY_QUADRANT_SEMANTICS_AND_REPLICATES_MISSING
+SRC-S10,Q,2.77,15.4,2.08,79.7,Q.pdf quadrant labels,direct_pdf_text_extraction,DESCRIPTIVE_ONLY_QUADRANT_SEMANTICS_AND_REPLICATES_MISSING

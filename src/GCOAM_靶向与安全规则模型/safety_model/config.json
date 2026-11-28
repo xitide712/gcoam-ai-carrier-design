@@ -1,0 +1,18 @@
+{
+  "model_name": "two_layer_safety_constraint_model_v1",
+  "wet_lab_constraints": {
+    "cell_viability_lower_min_pct": 80.0,
+    "hemolysis_upper_max_pct": 5.0
+  },
+  "engineering_constraints": {
+    "inside_applicability_domain_required": true,
+    "o2_lower95_min_mM": 0.12,
+    "glucose_lower95_min_mM": 6.0
+  },
+  "notes": {
+    "cell_viability": "80% is the project conservative gate; ISO-referenced literature commonly uses 70% as the cytotoxicity boundary.",
+    "hemolysis": "The direct Origin export gives a maximum mean of 3.50819% at 400 ug/mL; compare the measured mean with the strict <5% project gate.",
+    "engineering": "O2 and glucose gates are empirical V2 screening lines, not clinical safety thresholds.",
+    "candidate_transfer": "Wet-lab evidence is platform-level and must not be assumed candidate-specific without validation."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "design_name": "GCOAM_V2_LHS_256_v1",
+  "n_samples": 256,
+  "random_seed": 20260912,
+  "lhs_candidates": 24,
+  "batch_dx_um": 0.4,
+  "batch_solver_tolerance": 1e-6,
+  "validation_dx_um": 0.2,
+  "validation_cases": 8,
+  "parameters": {
+    "biofilm_thickness_um": {"low": 20.0, "high": 100.0, "scale": "linear"},
+    "carrier_depth_fraction": {"low": 0.05, "high": 0.90, "scale": "linear"},
+    "effective_source_multiplier": {"low": 1.0, "high": 1000.0, "scale": "log10"},
+    "H2O2_diffusion_ratio": {"low": 0.30, "high": 0.80, "scale": "linear"},
+    "O2_diffusion_ratio": {"low": 0.30, "high": 0.80, "scale": "linear"},
+    "glucose_diffusion_ratio": {"low": 0.40, "high": 0.90, "scale": "linear"},
+    "H2O2_decay_s_1": {"low": 0.05, "high": 1.0, "scale": "log10"},
+    "O2_consumption_s_1": {"low": 0.30, "high": 3.0, "scale": "log10"},
+    "glucose_consumption_s_1": {"low": 0.05, "high": 0.50, "scale": "log10"},
+    "GOx_activity_multiplier": {"low": 0.50, "high": 2.0, "scale": "linear"}
+  }
+}

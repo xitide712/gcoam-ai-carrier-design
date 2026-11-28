@@ -1,0 +1,40 @@
+{
+  "model_name": "GCOAM_2D_periodic_representative_cell_v1",
+  "geometry_um": {
+    "cell_size": 20.0,
+    "head_center_x": -0.6,
+    "head_radius": 0.3,
+    "tail_x_min": -0.3,
+    "tail_x_max": 0.9,
+    "tail_half_width": 0.2,
+    "total_length": 1.8
+  },
+  "numerics": {
+    "dx_um": 0.05,
+    "dt_H2O2_s": 120.0,
+    "dt_O2_s": 5.0,
+    "dt_gluconate_s": 30.0
+  },
+  "transport_m2_s": {
+    "H2O2": 2.07e-9,
+    "O2": 3.0e-9,
+    "glucose_gluconate_effective": 9.8e-10
+  },
+  "zero_dimensional_calibration": {
+    "H2O2_pH6": {"amplitude_mol_m3": 2.496926, "rate_s_1": 6.31814313e-5, "shape": 1.0},
+    "DeltaO2_GCO": {"amplitude_mg_L": 5.995253, "rate_s_1": 0.00126955019, "shape": 1.69},
+    "gluconate_GCO": {"amplitude_mol_m3": 18.39579, "rate_s_1": 0.000412548152, "shape": 1.0},
+    "initial_glucose_mol_m3": 20.0,
+    "initial_oxygen_mol_m3": 0.237
+  },
+  "snapshots": {
+    "H2O2_s": [1800, 7200, 43200],
+    "O2_s": [300, 900, 1800],
+    "gluconate_s": [1800, 5400, 14400]
+  },
+  "sensitivity": {
+    "grid_dx_um": [0.1, 0.05, 0.025],
+    "time_dt_s": [20.0, 10.0, 5.0],
+    "particle_spacing_um": [10.0, 20.0, 40.0]
+  }
+}

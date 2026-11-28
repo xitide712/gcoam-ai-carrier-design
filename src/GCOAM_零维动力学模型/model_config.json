@@ -1,0 +1,26 @@
+{
+  "model_name": "GCOAM_zero_dimensional_effective_kinetics_v1",
+  "equation": "dY/dt = k * (Y_inf - Y), Y(0)=0",
+  "solution": "Y(t) = Y_inf * (1-exp(-k*t))",
+  "initial_glucose_mM": 20.0,
+  "fit": {
+    "k_min": 0.0001,
+    "k_max": 100.0,
+    "grid_points": 80000,
+    "apply_gluconate_mass_balance": true,
+    "gluconate_upper_bound_mM": 20.0
+  },
+  "dataset_models": {
+    "O2_GCO": "weibull_activation",
+    "default": "first_order_saturation"
+  },
+  "digitization_uncertainty": {
+    "H2O2_mM": 0.12,
+    "Delta_O2_mg_L": 0.20,
+    "D_Gluconate_mM": 0.40,
+    "meaning": "Approximate reading resolution for sensitivity context; not biological replicate error."
+  },
+  "paper_anchor": {
+    "O2_GCO_30_min_mg_L": 5.9
+  }
+}

@@ -1,0 +1,33 @@
+===== 结晶紫定量.opju =====
+opj2dat 3.0.4, Copyright (C) 2008-2024 Stefan Gerlach, 2017 Miquel Garriga
+Parsing status = 0
+===== 溶血.opju =====
+opj2dat 3.0.4, Copyright (C) 2008-2024 Stefan Gerlach, 2017 Miquel Garriga
+Parsing status = 0
+===== 细胞靶向.opju =====
+opj2dat 3.0.4, Copyright (C) 2008-2024 Stefan Gerlach, 2017 Miquel Garriga
+Parsing status = 0
+===== CFU.opju =====
+opj2dat 3.0.4, Copyright (C) 2008-2024 Stefan Gerlach, 2017 Miquel Garriga
+Parsing status = 0
+===== mtt.opju =====
+opj2dat 3.0.4, Copyright (C) 2008-2024 Stefan Gerlach, 2017 Miquel Garriga
+Parsing status = 0
+===== syto9定量.opju =====
+opj2dat 3.0.4, Copyright (C) 2008-2024 Stefan Gerlach, 2017 Miquel Garriga
+Parsing status = 0
+===== Elisa\标曲.opju =====
+opj2dat 3.0.4, Copyright (C) 2008-2024 Stefan Gerlach, 2017 Miquel Garriga
+Parsing status = 0
+===== Elisa\il-10.opju =====
+opj2dat 3.0.4, Copyright (C) 2008-2024 Stefan Gerlach, 2017 Miquel Garriga
+Parsing status = 0
+===== Elisa\il-6.opju =====
+opj2dat 3.0.4, Copyright (C) 2008-2024 Stefan Gerlach, 2017 Miquel Garriga
+Parsing status = 0
+===== Elisa\tgf.opju =====
+opj2dat 3.0.4, Copyright (C) 2008-2024 Stefan Gerlach, 2017 Miquel Garriga
+Parsing status = 0
+===== Elisa\tnf.opju =====
+opj2dat 3.0.4, Copyright (C) 2008-2024 Stefan Gerlach, 2017 Miquel Garriga
+Parsing status = 0

@@ -1,0 +1,5 @@
+assay,replicate,target_group,comparator_group,target_value,comparator_value,target_sd,comparator_sd,target_n,comparator_n,unit,source
+Y_channel_ROI,1,S_aureus,E_coli,0.618,0.156,,,,,document_labeled_area,batch_2/细菌靶向荧光/新建 DOCX 文档.docx
+Y_channel_ROI,2,S_aureus,E_coli,0.959,0.178,,,,,document_labeled_area,batch_2/细菌靶向荧光/新建 DOCX 文档.docx
+Y_channel_ROI,3,S_aureus,E_coli,0.864,0.135,,,,,document_labeled_area,batch_2/细菌靶向荧光/新建 DOCX 文档.docx
+Transwell_summary,summary,S_aureus_biofilm,HUVEC,62.337,5.354,5.324,1.221,3,3,fluorescence_a.u.,batch_1/细胞靶向.opju; reference_study_Transwell

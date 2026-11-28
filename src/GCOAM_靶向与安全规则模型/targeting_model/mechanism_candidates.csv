@@ -1,0 +1,5 @@
+object,role,pdb_id,evidence_status,allowed_interpretation
+GQTTLTTSYCC,targeting_peptide,,paper_sequence,Gold-binding cysteines retain the GQTTLTTS recognition core
+SrtA,S_aureus_candidate_surface_target,1T2P,candidate_structure,Mechanism hypothesis only; not a verified receptor
+SpA,S_aureus_candidate_surface_target,4NPD,candidate_structure,Mechanism hypothesis only; not a verified receptor
+OmpA,E_coli_non_target_comparator,1OMT,candidate_structure,Negative-comparator hypothesis only

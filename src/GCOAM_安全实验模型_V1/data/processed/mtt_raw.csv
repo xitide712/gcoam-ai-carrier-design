@@ -1,0 +1,19 @@
+﻿source_id,record_id,concentration_ug_ml,replicate,absorbance,viability_percent_source,viability_percent_project_mean,source_locator,extraction_method,quality_flag
+SRC-S13,MTT-0-R1,0,1,1.213,104.659188955997,100.057520851309,"mtt(1).csv, row by concentration, raw OD columns B:D and viability columns E:G",direct_origin_csv_export,DIRECT_EXPORT
+SRC-S13,MTT-0-R2,0,2,1.119,96.548748921484,100.057520851309,"mtt(1).csv, row by concentration, raw OD columns B:D and viability columns E:G",direct_origin_csv_export,DIRECT_EXPORT
+SRC-S13,MTT-0-R3,0,3,1.147,98.9646246764452,100.057520851309,"mtt(1).csv, row by concentration, raw OD columns B:D and viability columns E:G",direct_origin_csv_export,DIRECT_EXPORT
+SRC-S13,MTT-50-R1,50,1,1.124,96.9801553062985,99.3385102099511,"mtt(1).csv, row by concentration, raw OD columns B:D and viability columns E:G",direct_origin_csv_export,DIRECT_EXPORT
+SRC-S13,MTT-50-R2,50,2,1.133,97.7566867989646,99.3385102099511,"mtt(1).csv, row by concentration, raw OD columns B:D and viability columns E:G",direct_origin_csv_export,DIRECT_EXPORT
+SRC-S13,MTT-50-R3,50,3,1.197,103.27868852459,99.3385102099511,"mtt(1).csv, row by concentration, raw OD columns B:D and viability columns E:G",direct_origin_csv_export,DIRECT_EXPORT
+SRC-S13,MTT-100-R1,100,1,1.077,92.9249352890423,96.6062697727927,"mtt(1).csv, row by concentration, raw OD columns B:D and viability columns E:G",direct_origin_csv_export,DIRECT_EXPORT
+SRC-S13,MTT-100-R2,100,2,1.134,97.8429680759275,96.6062697727927,"mtt(1).csv, row by concentration, raw OD columns B:D and viability columns E:G",direct_origin_csv_export,DIRECT_EXPORT
+SRC-S13,MTT-100-R3,100,3,1.148,99.0509059534081,96.6062697727927,"mtt(1).csv, row by concentration, raw OD columns B:D and viability columns E:G",direct_origin_csv_export,DIRECT_EXPORT
+SRC-S13,MTT-150-R1,150,1,1.103,95.1682484900776,95.8872591314352,"mtt(1).csv, row by concentration, raw OD columns B:D and viability columns E:G",direct_origin_csv_export,DIRECT_EXPORT
+SRC-S13,MTT-150-R2,150,2,1.13,97.4978429680759,95.8872591314352,"mtt(1).csv, row by concentration, raw OD columns B:D and viability columns E:G",direct_origin_csv_export,DIRECT_EXPORT
+SRC-S13,MTT-150-R3,150,3,1.101,94.9956859361519,95.8872591314352,"mtt(1).csv, row by concentration, raw OD columns B:D and viability columns E:G",direct_origin_csv_export,DIRECT_EXPORT
+SRC-S13,MTT-200-R1,200,1,1.124,96.9801553062985,95.5996548748922,"mtt(1).csv, row by concentration, raw OD columns B:D and viability columns E:G",direct_origin_csv_export,DIRECT_EXPORT
+SRC-S13,MTT-200-R2,200,2,1.103,95.1682484900776,95.5996548748922,"mtt(1).csv, row by concentration, raw OD columns B:D and viability columns E:G",direct_origin_csv_export,DIRECT_EXPORT
+SRC-S13,MTT-200-R3,200,3,1.097,94.6505608283003,95.5996548748922,"mtt(1).csv, row by concentration, raw OD columns B:D and viability columns E:G",direct_origin_csv_export,DIRECT_EXPORT
+SRC-S13,MTT-250-R1,250,1,1.11,95.772217428818,94.0178314639057,"mtt(1).csv, row by concentration, raw OD columns B:D and viability columns E:G",direct_origin_csv_export,DIRECT_EXPORT
+SRC-S13,MTT-250-R2,250,2,1.066,91.9758412424504,94.0178314639057,"mtt(1).csv, row by concentration, raw OD columns B:D and viability columns E:G",direct_origin_csv_export,DIRECT_EXPORT
+SRC-S13,MTT-250-R3,250,3,1.093,94.3054357204487,94.0178314639057,"mtt(1).csv, row by concentration, raw OD columns B:D and viability columns E:G",direct_origin_csv_export,DIRECT_EXPORT

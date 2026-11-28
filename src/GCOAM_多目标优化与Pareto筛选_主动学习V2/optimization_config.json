@@ -1,0 +1,38 @@
+{
+  "random_seed": 20260913,
+  "population_size": 320,
+  "generations": 100,
+  "crossover_probability": 0.9,
+  "mutation_probability_per_variable": 0.1,
+  "sbx_distribution_index": 15.0,
+  "mutation_distribution_index": 20.0,
+  "decision_bounds": {
+    "biofilm_thickness_um": {"min": 20.0, "max": 100.0, "scale": "linear"},
+    "carrier_depth_fraction": {"min": 0.05, "max": 0.90, "scale": "linear"},
+    "effective_source_multiplier": {"min": 1.0, "max": 1000.0, "scale": "log10"},
+    "H2O2_diffusion_ratio": {"min": 0.30, "max": 0.80, "scale": "linear"},
+    "O2_diffusion_ratio": {"min": 0.30, "max": 0.80, "scale": "linear"},
+    "glucose_diffusion_ratio": {"min": 0.40, "max": 0.90, "scale": "linear"},
+    "H2O2_decay_s_1": {"min": 0.05, "max": 1.00, "scale": "log10"},
+    "O2_consumption_s_1": {"min": 0.30, "max": 3.00, "scale": "log10"},
+    "glucose_consumption_s_1": {"min": 0.05, "max": 0.50, "scale": "log10"},
+    "GOx_activity_multiplier": {"min": 0.50, "max": 2.00, "scale": "linear"}
+  },
+  "objectives": [
+    "maximize efficacy score: 50% normalized log GP H_AUC_mean + 50% XGBoost coverage",
+    "maximize oxygen-support score: 65% XGBoost hypoxia relief + 35% normalized log GP O2",
+    "minimize burden score: 55% normalized log source + 45% GP H2O2 peak-to-mean ratio"
+  ],
+  "constraints": {
+    "inside_applicability_domain": true,
+    "gp_glucose_lower95_min_mM": 6.0,
+    "gp_O2_lower95_min_mM": 0.12
+  },
+  "notes": [
+    "This optimization uses the accepted 286-row active-learning surrogate update and does not overwrite the original Pareto baseline.",
+    "The glucose and oxygen floors equal approximately the fifth percentile of the 256-run simulator data.",
+    "H2O2 peak-to-mean ratio is a numerical hotspot surrogate, not a clinically validated toxicity threshold.",
+    "Fixed normalization anchors are the fifth and ninety-fifth percentiles of the 256-run V2 data, preventing generation-dependent objective scaling.",
+    "All shortlisted designs require high-resolution V2 re-simulation."
+  ]
+}

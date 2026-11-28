@@ -1,0 +1,7 @@
+﻿target,recommended_model,cross_validated_r2,cross_validated_rmse,selection_rule
+H_AUC_mean_mM_h,Gaussian_process,0.988233908089498,0.002192407221797105,highest five-fold out-of-fold R2; verify final optimization candidates with V2 simulator
+H_AUC_max_mM_h,Gaussian_process,0.9914416728394908,0.0032803607396500695,highest five-fold out-of-fold R2; verify final optimization candidates with V2 simulator
+H_relative50_coverage,Random_forest,0.6551466203066343,0.13199332184083584,highest five-fold out-of-fold R2; verify final optimization candidates with V2 simulator
+O2_mean_after_mM,Gaussian_process,0.9968222393604993,0.19251774820777018,highest five-fold out-of-fold R2; verify final optimization candidates with V2 simulator
+hypoxia_relief_points,XGBoost,0.727608046570389,0.10955261500601851,highest five-fold out-of-fold R2; verify final optimization candidates with V2 simulator
+glucose_at_carrier_mM,Gaussian_process,0.9965383094277307,0.2215433563286463,highest five-fold out-of-fold R2; verify final optimization candidates with V2 simulator

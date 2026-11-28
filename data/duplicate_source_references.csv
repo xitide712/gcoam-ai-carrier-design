@@ -1,0 +1,4 @@
+duplicate_source,canonical_packaged_file,sha256,reason
+batch_2/mtt.opju,batch_1/mtt.opju,17a6b1ed339397277a4733e71d012ddb96c41d5719c6d837604d8001ac0b838a,两批资料中的文件完全相同仅保留一个物理副本
+batch_2/溶血.opju,batch_1/溶血.opju,ad727b379564e0150066035f05fc30b34a224860225e97642fd0a0fd3821f585,两批资料中的文件完全相同仅保留一个物理副本
+

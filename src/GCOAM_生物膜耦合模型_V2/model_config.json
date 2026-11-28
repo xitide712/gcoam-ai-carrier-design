@@ -1,0 +1,17 @@
+{
+  "model_name": "GCOAM_biofilm_coupled_quasisteady_V2",
+  "domain_um": {"width": 20.0, "biofilm_thickness": 50.0, "fluid_cap": 10.0, "dx": 0.2},
+  "carrier_um": {"head_center_x": -0.6, "head_radius": 0.3, "tail_x_min": -0.3, "tail_x_max": 0.9, "tail_half_width": 0.2, "depths_from_surface": [2.0, 25.0, 45.0]},
+  "water_diffusion_m2_s": {"H2O2": 2.07e-9, "O2": 3.0e-9, "glucose": 9.8e-10},
+  "biofilm_diffusion_ratio": {"H2O2": 0.5, "O2": 0.5, "glucose": 0.6},
+  "biofilm_effective_first_order_s_1": {"H2O2_decay": 0.5, "O2_consumption": 3.0, "glucose_consumption": 0.37},
+  "carrier_effective": {"reference_tail_area_fraction": 0.0012, "GOx_local_first_order_s_1": 0.34379},
+  "zero_dimensional_calibration": {
+    "H2O2_pH6": {"amplitude_mol_m3": 2.496926, "rate_s_1": 6.31814313e-5, "shape": 1.0},
+    "DeltaO2_GCO": {"amplitude_mol_m3": 0.18735165625, "rate_s_1": 0.00126955019, "shape": 1.69}
+  },
+  "boundary": {"top_H2O2_mol_m3": 0.0, "top_O2_mol_m3": 0.237, "top_glucose_mol_m3": 20.0},
+  "metrics": {"H2O2_exposure_time_s": 7200, "H2O2_AUC_thresholds_mM_h": [0.1, 0.5, 1.0], "relative_AUC_levels": [0.1, 0.5, 0.9], "oxygen_evaluation_time_s": 900, "hypoxia_threshold_mol_m3": 0.06, "glucose_thresholds_mol_m3": [1.0, 5.0, 10.0], "oxidative_exposure_E50_mM_h": 0.5},
+  "solver": {"relative_tolerance": 1e-8, "maximum_iterations": 4000},
+  "sensitivity": {"biofilm_thickness_um": [20.0, 50.0, 100.0], "H2O2_decay_s_1": [0.05, 0.5, 1.0], "H2O2_diffusion_ratio": [0.3, 0.5, 0.8], "effective_source_multiplier": [1.0, 10.0, 100.0, 1000.0]}
+}

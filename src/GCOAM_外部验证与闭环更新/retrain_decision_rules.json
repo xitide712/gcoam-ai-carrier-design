@@ -1,0 +1,35 @@
+{
+  "rules_version": "v1_frozen_before_external_validation",
+  "continuous_targets": [
+    "H_AUC_mean_mM_h",
+    "H_AUC_max_mM_h",
+    "O2_mean_after_mM",
+    "glucose_at_carrier_mM"
+  ],
+  "threshold_targets": [
+    "H_relative50_coverage",
+    "hypoxia_relief_points"
+  ],
+  "continuous_relative_error": {
+    "target": 0.05,
+    "acceptable": 0.10,
+    "active_learning_trigger": 0.20
+  },
+  "threshold_absolute_error": {
+    "target": 0.05,
+    "acceptable": 0.10,
+    "active_learning_trigger": 0.15
+  },
+  "numerical_quality": {
+    "required_converged": true,
+    "maximum_relative_residual": 1e-8,
+    "require_nonnegative_fields": true
+  },
+  "decision": {
+    "KEEP_FROZEN_MODEL": "all observations are acceptable and no active-learning trigger is crossed",
+    "REVIEW_WITHOUT_RETRAINING": "no active-learning trigger is crossed but at least one observation exceeds the acceptable limit",
+    "ACTIVE_LEARNING_AND_RETRAIN": "any valid external observation crosses the active-learning trigger",
+    "INVALID_NUMERICAL_VALIDATION": "any V2 result fails convergence, residual, nonnegativity or input identity checks"
+  },
+  "note": "These are internal computational quality gates fixed before seeing external V2 results; they are not biological efficacy or clinical safety thresholds."
+}

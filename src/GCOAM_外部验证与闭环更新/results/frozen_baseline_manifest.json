@@ -1,0 +1,212 @@
+{
+  "frozen_utc": "2026-09-13T01:05:51.174739+00:00",
+  "checkpoint": "before Pareto candidate high-resolution V2 external validation",
+  "file_count": 34,
+  "files": [
+    {
+      "relative_path_from_outputs": "GCOAM_代理模型训练/models/applicability_domain.json",
+      "bytes": 265,
+      "sha256": "d688c184a3435dca89370f1c99a53fc1e13c66606cf0474b92b451ba9b04e5a2",
+      "last_modified_utc": "2026-09-12T15:10:56.576564+00:00"
+    },
+    {
+      "relative_path_from_outputs": "GCOAM_代理模型训练/models/gp_H_AUC_max_mM_h.npz",
+      "bytes": 277288,
+      "sha256": "31f04c56d2dab459692fcae65ad1ad0742f26f3f86437cb94fa6e6fc75eed239",
+      "last_modified_utc": "2026-09-12T11:38:46.985511+00:00"
+    },
+    {
+      "relative_path_from_outputs": "GCOAM_代理模型训练/models/gp_H_AUC_mean_mM_h.npz",
+      "bytes": 277218,
+      "sha256": "3d7c727f6f0f46db35b54c9ff71a34216d13d560752e6d7da36d070524e4a01c",
+      "last_modified_utc": "2026-09-12T11:38:46.572839+00:00"
+    },
+    {
+      "relative_path_from_outputs": "GCOAM_代理模型训练/models/gp_H_relative50_coverage.npz",
+      "bytes": 277111,
+      "sha256": "44ec722fc0e539aeecd4bfa7e3d04b20f8c1cd269a623f5907a94648a220b9f4",
+      "last_modified_utc": "2026-09-12T11:38:47.416234+00:00"
+    },
+    {
+      "relative_path_from_outputs": "GCOAM_代理模型训练/models/gp_O2_mean_after_mM.npz",
+      "bytes": 277331,
+      "sha256": "43c665dddd974134f6d6d576924c4aff4665efca6b7407a044967acfabb02462",
+      "last_modified_utc": "2026-09-12T11:38:47.821259+00:00"
+    },
+    {
+      "relative_path_from_outputs": "GCOAM_代理模型训练/models/gp_glucose_at_carrier_mM.npz",
+      "bytes": 277212,
+      "sha256": "d90f8abb74b07cedfcfdac7765a41a3714e67a044d2493b3e9e179ed79e92da4",
+      "last_modified_utc": "2026-09-12T11:38:48.647223+00:00"
+    },
+    {
+      "relative_path_from_outputs": "GCOAM_代理模型训练/models/gp_hypoxia_relief_points.npz",
+      "bytes": 277088,
+      "sha256": "6c745380d34e605e5040d4440c4b4549b81ecdc2c9c61938009eda55f47e622a",
+      "last_modified_utc": "2026-09-12T11:38:48.243254+00:00"
+    },
+    {
+      "relative_path_from_outputs": "GCOAM_代理模型训练/models/gp_uncertainty_calibration.json",
+      "bytes": 271,
+      "sha256": "0ee86f249407fa669f3414fde66d935db423dd6dc38a92e8bedeb3d4651f323c",
+      "last_modified_utc": "2026-09-12T15:10:56.569528+00:00"
+    },
+    {
+      "relative_path_from_outputs": "GCOAM_代理模型训练/models/model_selection.json",
+      "bytes": 255,
+      "sha256": "2a6586093b5d8f6de5e4aa5736b698c66c25fac32c7d955e75d0de6611fc48b3",
+      "last_modified_utc": "2026-09-12T15:10:54.610047+00:00"
+    },
+    {
+      "relative_path_from_outputs": "GCOAM_代理模型训练/models/preprocessing.json",
+      "bytes": 1982,
+      "sha256": "07fdff91ea2ac85b432143c6caf7b5378e43a90073479f03f39120ec62c83949",
+      "last_modified_utc": "2026-09-12T11:38:46.175028+00:00"
+    },
+    {
+      "relative_path_from_outputs": "GCOAM_代理模型训练/models/random_forest_H_AUC_max_mM_h.json.gz",
+      "bytes": 661671,
+      "sha256": "2443b8d558a7d9cad6948fb5a8db22892f7b4abe9466e873e88b6972df2c500f",
+      "last_modified_utc": "2026-09-12T11:39:20.306251+00:00"
+    },
+    {
+      "relative_path_from_outputs": "GCOAM_代理模型训练/models/random_forest_H_AUC_mean_mM_h.json.gz",
+      "bytes": 662446,
+      "sha256": "fd1cb1e4fc085c399b8a98bc7a5d8845455b1d2598bffc94da82e7213a81bed9",
+      "last_modified_utc": "2026-09-12T11:39:04.414164+00:00"
+    },
+    {
+      "relative_path_from_outputs": "GCOAM_代理模型训练/models/random_forest_H_relative50_coverage.json.gz",
+      "bytes": 667336,
+      "sha256": "47dc6bdd62123b4c6f9796d792977f0e6a9dd4ef0ba337601751a0b240f26148",
+      "last_modified_utc": "2026-09-12T11:39:36.237788+00:00"
+    },
+    {
+      "relative_path_from_outputs": "GCOAM_代理模型训练/models/random_forest_O2_mean_after_mM.json.gz",
+      "bytes": 663367,
+      "sha256": "04c73dcd196005dbdb4b2dc26c55654143079f30fd8d8f5599f17e4ff18d43e8",
+      "last_modified_utc": "2026-09-12T11:39:51.897613+00:00"
+    },
+    {
+      "relative_path_from_outputs": "GCOAM_代理模型训练/models/random_forest_glucose_at_carrier_mM.json.gz",
+      "bytes": 664870,
+      "sha256": "a6c8bd3b8c199f23e8a7ea5dba448b81b16b4acd3848abeb6be0eacd8b9bd2c9",
+      "last_modified_utc": "2026-09-12T11:40:15.884846+00:00"
+    },
+    {
+      "relative_path_from_outputs": "GCOAM_代理模型训练/models/random_forest_hypoxia_relief_points.json.gz",
+      "bytes": 251875,
+      "sha256": "3a4e94d8bd9fd16ed40c2b438df93e7c7dce34c4d96428309e3f15882acf4bd9",
+      "last_modified_utc": "2026-09-12T11:40:00.260851+00:00"
+    },
+    {
+      "relative_path_from_outputs": "GCOAM_代理模型训练/models/xgboost_H_AUC_max_mM_h.json",
+      "bytes": 513162,
+      "sha256": "e09ee83f5f5cb39beb4ae0f7aff264ecdd0d7e935a038d679a0d9ebfa551139a",
+      "last_modified_utc": "2026-09-12T15:10:54.813135+00:00"
+    },
+    {
+      "relative_path_from_outputs": "GCOAM_代理模型训练/models/xgboost_H_AUC_mean_mM_h.json",
+      "bytes": 510638,
+      "sha256": "cb224323ab549546bf1d07d6fb6d9aff1b7d1cc65ef5561c23f3cf85f93b6a71",
+      "last_modified_utc": "2026-09-12T15:10:54.712707+00:00"
+    },
+    {
+      "relative_path_from_outputs": "GCOAM_代理模型训练/models/xgboost_H_relative50_coverage.json",
+      "bytes": 182970,
+      "sha256": "06341215046b31b71c0e2c7bd79515b36abe43af51478205646e6bc0af5e96e8",
+      "last_modified_utc": "2026-09-12T15:10:54.854688+00:00"
+    },
+    {
+      "relative_path_from_outputs": "GCOAM_代理模型训练/models/xgboost_O2_mean_after_mM.json",
+      "bytes": 511207,
+      "sha256": "e05f102655061a7db3d297a14f9b9191b9c632faf694ffb81ffa6fd2b552bba3",
+      "last_modified_utc": "2026-09-12T15:10:54.953218+00:00"
+    },
+    {
+      "relative_path_from_outputs": "GCOAM_代理模型训练/models/xgboost_glucose_at_carrier_mM.json",
+      "bytes": 527714,
+      "sha256": "a55a85a10db793f97f9fab0f9fbb758d23f8dda3781b1d042aa9c4d3a6ced40c",
+      "last_modified_utc": "2026-09-12T15:10:55.120677+00:00"
+    },
+    {
+      "relative_path_from_outputs": "GCOAM_代理模型训练/models/xgboost_hypoxia_relief_points.json",
+      "bytes": 323726,
+      "sha256": "f71601afbdda1c8365bcb159950e176911d6b1e47788db1cd8dc770af87452af",
+      "last_modified_utc": "2026-09-12T15:10:55.022317+00:00"
+    },
+    {
+      "relative_path_from_outputs": "GCOAM_代理模型训练/results/cross_validation_metrics.csv",
+      "bytes": 2897,
+      "sha256": "bd7efda377fa45ab8c9736e1e67333ae98c889e7db0b98e6db6e2e11dddae2b7",
+      "last_modified_utc": "2026-09-12T15:10:54.607651+00:00"
+    },
+    {
+      "relative_path_from_outputs": "GCOAM_代理模型训练/training_config.json",
+      "bytes": 1266,
+      "sha256": "4c1da676057d4b5fb05a745ff91be6663c4126e0612b8b8fe42f20402145462f",
+      "last_modified_utc": "2026-09-12T15:06:37.300176+00:00"
+    },
+    {
+      "relative_path_from_outputs": "GCOAM_外部验证与闭环更新/retrain_decision_rules.json",
+      "bytes": 1297,
+      "sha256": "df0599788ba4ddea921f3b715e079fa901fda6339b5110ad37c4e436b5d14e61",
+      "last_modified_utc": "2026-09-13T01:05:09.002803+00:00"
+    },
+    {
+      "relative_path_from_outputs": "GCOAM_多目标优化与Pareto筛选/optimization_config.json",
+      "bytes": 1901,
+      "sha256": "5e0a799733ee686279efa884ed8b329362bfad2afc56d204977312ac5098310f",
+      "last_modified_utc": "2026-09-12T15:38:59.307202+00:00"
+    },
+    {
+      "relative_path_from_outputs": "GCOAM_多目标优化与Pareto筛选/optimize_pareto.py",
+      "bytes": 29289,
+      "sha256": "4bd87ef6243a3bae78a159009ab233cb38983caa32735ad7b19698956813ba4c",
+      "last_modified_utc": "2026-09-12T15:44:24.014934+00:00"
+    },
+    {
+      "relative_path_from_outputs": "GCOAM_多目标优化与Pareto筛选/results/pareto_front_full.csv",
+      "bytes": 173512,
+      "sha256": "8bd6509ff4ed2b8b6a570df91da84368321a868efd6dc6ff7085cf9f8ba8afb9",
+      "last_modified_utc": "2026-09-12T15:47:43.956341+00:00"
+    },
+    {
+      "relative_path_from_outputs": "GCOAM_多目标优化与Pareto筛选/results/selected_candidates.csv",
+      "bytes": 4829,
+      "sha256": "1be9b9769427c1c9a708e8a57f9aedff07f3f1b5bec5785c9814bbeb202f4db2",
+      "last_modified_utc": "2026-09-12T15:47:44.016211+00:00"
+    },
+    {
+      "relative_path_from_outputs": "GCOAM_多目标优化与Pareto筛选/results/v2_revalidation_queue.csv",
+      "bytes": 7434,
+      "sha256": "f6377178792daf7c5d7f56537a6e9514cde3e8e5e915bb0b9fa591c639c687e1",
+      "last_modified_utc": "2026-09-12T15:47:44.017210+00:00"
+    },
+    {
+      "relative_path_from_outputs": "GCOAM_批量仿真设计/batch_config.json",
+      "bytes": 1007,
+      "sha256": "d68dff3cdbf26c3575cf54d2409da87c1e83fdf39c359b7e94ed1036fe1b4de0",
+      "last_modified_utc": "2026-09-12T11:21:19.799663+00:00"
+    },
+    {
+      "relative_path_from_outputs": "GCOAM_批量仿真设计/results/modeling_dataset.csv",
+      "bytes": 112145,
+      "sha256": "00cfec0e13187735fba0448064ec3bb5801387ffaeb4d85bc3d9043ce8b4397e",
+      "last_modified_utc": "2026-09-12T11:25:15.029446+00:00"
+    },
+    {
+      "relative_path_from_outputs": "GCOAM_生物膜耦合模型_V2/model_config.json",
+      "bytes": 1548,
+      "sha256": "7b7b872cdfea41eb98d96ec46b06ec392cb30696fb54391737aa660119471ad4",
+      "last_modified_utc": "2026-09-12T11:12:25.949084+00:00"
+    },
+    {
+      "relative_path_from_outputs": "GCOAM_生物膜耦合模型_V2/run_biofilm_coupled_v2.py",
+      "bytes": 12274,
+      "sha256": "e9b5ffa78a7b3fd5c359a1bb165b6597a6309f7a4aee5afd4a8c157956292a02",
+      "last_modified_utc": "2026-09-12T11:16:12.439406+00:00"
+    }
+  ],
+  "rule": "Any changed hash creates a new baseline version; never overwrite this validation baseline silently."
+}

@@ -1,0 +1,53 @@
+{
+  "model_version": "1.2-final",
+  "hard_safety_pass": true,
+  "safety_score_v1": 0.7336885983046595,
+  "safety_score_weight_sensitivity_ci95": [
+    0.6389684408858916,
+    0.8159843217217893
+  ],
+  "evidence_level": "PARTIAL",
+  "subscores": {
+    "hemolysis_margin": 0.298787210584344,
+    "mtt_viability": 0.940178314639057,
+    "inflammation_recovery": 0.8747314359930856,
+    "flow_similarity_auxiliary": 0.9554405449291191
+  },
+  "weights": {
+    "hemolysis": 0.3,
+    "mtt": 0.3,
+    "inflammation": 0.25,
+    "flow": 0.15
+  },
+  "hemolysis_model": {
+    "descriptive_ols_intercept": 0.7564354537174635,
+    "descriptive_ols_slope_per_ug_ml": 0.007079238770912226,
+    "descriptive_ols_r2": 0.9818526522027257
+  },
+  "mtt_model": {
+    "descriptive_ols_intercept": 99.92741416382493,
+    "descriptive_ols_slope_per_ug_ml": -0.024076584904885404,
+    "descriptive_ols_r2": 0.9384626596461867,
+    "normalization": "Direct Origin-exported viability percentages used; raw OD retained for audit."
+  },
+  "inflammation_model": {
+    "composite_recovery_equal_weight": {
+      "GC@AM": 0.0,
+      "GC@AM_ci95": [
+        0.0,
+        0.006659955257270678
+      ],
+      "GCO@AM": 0.8747314359930856,
+      "GCO@AM_ci95": [
+        0.8103951522641063,
+        0.9346985705906086
+      ]
+    }
+  },
+  "flow_model": {
+    "gco_similarity_to_control": 0.9554405449291191,
+    "model_note": "Q1-Q4 semantics unconfirmed; auxiliary similarity only."
+  },
+  "scope_warning": "Experimental evidence model, not a population clinical risk model.",
+  "provenance_warning": "Hemolysis and MTT use direct Origin CSV exports. ELISA remains preview-transcribed. Histology is retained outside the quantitative model as qualitative evidence."
+}

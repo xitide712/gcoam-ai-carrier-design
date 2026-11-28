@@ -1,0 +1,16 @@
+{
+  "created_utc": "2026-09-12T11:25:20.168018+00:00",
+  "design_name": "GCOAM_V2_LHS_256_v1",
+  "samples": 256,
+  "dimensions": 10,
+  "seed": 20260912,
+  "lhs_candidates": 24,
+  "maximin_min_distance": 0.4132418322311676,
+  "maximum_absolute_input_correlation": 0.14967450510155733,
+  "batch_dx_um": 0.4,
+  "validation_dx_um": 0.2,
+  "validation_cases": 8,
+  "maximum_validation_relative_error": 0.04923344173394588,
+  "all_batch_runs_converged": true,
+  "runtime_seconds": 38.389270544052124
+}

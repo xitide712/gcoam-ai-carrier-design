@@ -1,0 +1,10 @@
+parameter,recommended,range,unit,evidence_type,evidence_and_boundary
+H2O2 biofilm diffusion ratio,0.5,0.3-0.8,dimensionless,external experimental prior,Small-solute H2O2 effective diffusion in biofilm reported about half of water; species and matrix differ
+O2 biofilm diffusion ratio,0.5,0.3-0.8,dimensionless,model prior,Active-cell partitioning affects oxygen more than glucose; exact S. aureus value unavailable
+Glucose biofilm diffusion ratio,0.6,0.4-0.9,dimensionless,model prior,Small-solute biofilm prior; exact S. aureus value unavailable
+H2O2 effective decay,0.5,0.05-1.0,s^-1,calibrated prior,Catalase-positive biofilms can block 50 mM H2O2 across about 100-130 um; not a direct S. aureus measurement
+O2 effective consumption,3.0,0.3-3.0,s^-1,penetration-length prior,Chosen to give tens-of-micrometre oxygen penetration; not a direct fitted S. aureus constant
+Glucose effective consumption,0.37,0.05-0.5,s^-1,penetration-length prior,Corresponds to about 40 um characteristic penetration at the selected diffusivity
+Hypoxia threshold,0.06,0.03-0.10,mol/m3,model assumption,Used only for comparative hypoxic-area metric
+Oxidative exposure E50,0.5,0.1-1.0,mM h,model assumption,Defines a dimensionless exposure proxy and is not a measured kill threshold
+Effective source multiplier,1,1-1000,relative,sensitivity variable,Represents unresolved particle dose out-of-plane density and loading; not a measured formulation value

@@ -1,0 +1,16 @@
+{
+  "analysis": "GCOAM A3 AI interpretation and design rules",
+  "training_rows": 286,
+  "pdp_background_rows": 96,
+  "surface_background_rows": 48,
+  "grid_points_per_feature": 31,
+  "deployed_models": {
+    "H_AUC_mean_mM_h": "Gaussian_process",
+    "H_AUC_max_mM_h": "Gaussian_process",
+    "H_relative50_coverage": "XGBoost",
+    "O2_mean_after_mM": "Gaussian_process",
+    "hypoxia_relief_points": "XGBoost",
+    "glucose_at_carrier_mM": "Gaussian_process"
+  },
+  "important_limitation": "Partial dependence describes surrogate associations within the sampled range, not causal biological effects."
+}

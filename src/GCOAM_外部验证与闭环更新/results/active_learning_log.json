@@ -1,0 +1,18 @@
+{
+  "created_utc": "2026-09-13T01:31:09.126262+00:00",
+  "selection_method": "greedy diversity-weighted acquisition on Pareto points",
+  "acquisition_weights": {
+    "XGBoost_RF_hypoxia_disagreement": 0.5,
+    "XGBoost_predicted_hypoxia": 0.3,
+    "nearest_training_distance": 0.2
+  },
+  "design_points": 30,
+  "update_train_points": 24,
+  "locked_confirmation_points": 6,
+  "augmented_training_rows": 286,
+  "split_frozen_sha256": "3bdeac10dd2da2668fc4507785b7e3c84d40a972c337a17aace958c9de5d0d46",
+  "all_converged": true,
+  "all_nonnegative": true,
+  "maximum_relative_residual": 9.999577093052033e-09,
+  "rule": "The six confirmation results are excluded from the 286-row augmented training dataset."
+}

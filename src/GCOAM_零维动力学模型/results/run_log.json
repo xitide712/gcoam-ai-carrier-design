@@ -1,0 +1,11 @@
+{
+  "run_utc": "2026-09-27T02:51:31.284306+00:00",
+  "python": "standard-library only",
+  "datasets": 8,
+  "observations": 62,
+  "model_equation": "dY/dt = k * (Y_inf - Y), Y(0)=0",
+  "mass_balance_cap_mM": 20.0,
+  "paper_O2_anchor_30min_mg_L": 5.9,
+  "model_O2_30min_mg_L": 5.889945561200054,
+  "warning": "Digitized means are not independent biological replicates; LOO ranges are stability diagnostics, not confidence intervals."
+}

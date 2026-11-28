@@ -1,0 +1,22 @@
+{
+  "model_name": "evidence_constrained_targeting_score_v2",
+  "ratio_anchor": 16.0,
+  "weights": {
+    "bacteria_cell_selectivity": 0.60,
+    "species_selectivity": 0.25,
+    "conjugation_evidence": 0.15
+  },
+  "confidence_points": {
+    "bacteria_cell_ratio": 35,
+    "species_ratio_quantitative": 20,
+    "species_result_qualitative": 10,
+    "replicates_at_least_3": 15,
+    "raw_roi_available": 15,
+    "receptor_verified": 15
+  },
+  "interpretation": {
+    "strong": 75,
+    "moderate": 50
+  },
+  "disclaimer": "Heuristic evidence score with replicate-level statistical fusion and an internal image diagnostic; not a binding affinity or independent biological-batch validation. Compare candidates only under the same assay protocol."
+}

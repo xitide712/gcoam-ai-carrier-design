@@ -1,0 +1,89 @@
+{
+  "inputs": [
+    "biofilm_thickness_um",
+    "carrier_depth_fraction",
+    "effective_source_multiplier",
+    "H2O2_diffusion_ratio",
+    "O2_diffusion_ratio",
+    "glucose_diffusion_ratio",
+    "H2O2_decay_s_1",
+    "O2_consumption_s_1",
+    "glucose_consumption_s_1",
+    "GOx_activity_multiplier"
+  ],
+  "targets": [
+    "H_AUC_mean_mM_h",
+    "H_AUC_max_mM_h",
+    "H_relative50_coverage",
+    "O2_mean_after_mM",
+    "hypoxia_relief_points",
+    "glucose_at_carrier_mM"
+  ],
+  "log10_inputs": [
+    "effective_source_multiplier",
+    "H2O2_decay_s_1",
+    "O2_consumption_s_1",
+    "glucose_consumption_s_1"
+  ],
+  "x_mean": [
+    61.49372730786909,
+    0.4604584107750064,
+    1.5597077336345546,
+    0.5537621766689264,
+    0.5510080195726296,
+    0.6501178037230786,
+    -0.7175896505550637,
+    0.006572408594702014,
+    -0.8156179487203115,
+    1.2247793866593555
+  ],
+  "x_std": [
+    22.304089709739348,
+    0.23669821913234954,
+    0.8667195432578664,
+    0.14073415279430718,
+    0.14048644176016942,
+    0.1389843893393336,
+    0.4058122471761756,
+    0.2868306620138788,
+    0.28443395104303054,
+    0.4174496604710315
+  ],
+  "z_mean": [
+    -2.5643808771243815,
+    -2.2813930992184908,
+    0.3836131407611741,
+    -0.09611983937652215,
+    1.4753496009672344,
+    14.30004403908271
+  ],
+  "z_std": [
+    0.8824717468208464,
+    0.8686725833611004,
+    1.2510639356460644,
+    0.6336040757085613,
+    2.0467585580707643,
+    3.765430258658331
+  ],
+  "target_transforms": {
+    "H_AUC_mean_mM_h": {
+      "transform": "log10"
+    },
+    "H_AUC_max_mM_h": {
+      "transform": "log10"
+    },
+    "H_relative50_coverage": {
+      "transform": "logit"
+    },
+    "O2_mean_after_mM": {
+      "transform": "log10"
+    },
+    "hypoxia_relief_points": {
+      "transform": "asinh",
+      "scale": 0.01
+    },
+    "glucose_at_carrier_mM": {
+      "transform": "identity"
+    }
+  }
+}

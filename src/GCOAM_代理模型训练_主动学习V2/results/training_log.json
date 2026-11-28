@@ -1,0 +1,11 @@
+{
+  "trained_utc": "2026-09-13T01:37:07.555321+00:00",
+  "samples": 286,
+  "inputs": 10,
+  "targets": 6,
+  "folds": 5,
+  "gp_models": 6,
+  "rf_models": 6,
+  "rf_trees_per_final_model": 320,
+  "runtime_seconds": 290.74183344841003
+}

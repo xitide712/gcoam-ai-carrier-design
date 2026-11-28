@@ -1,0 +1,26 @@
+field,role,unit,scale,meaning,evidence_identity
+sample_id,key,-,categorical,Unique simulation condition,generated identifier
+biofilm_thickness_um,input,um,linear,Biofilm thickness,model range
+carrier_depth_fraction,input,-,linear,Depth below surface divided by biofilm thickness,design variable
+effective_source_multiplier,input,x,log10,Unresolved dose loading and out-of-plane particle-density multiplier,sensitivity variable
+H2O2_diffusion_ratio,input,-,linear,Biofilm effective diffusion divided by water diffusion,literature prior range
+O2_diffusion_ratio,input,-,linear,Biofilm effective diffusion divided by water diffusion,model prior range
+glucose_diffusion_ratio,input,-,linear,Biofilm effective diffusion divided by water diffusion,model prior range
+H2O2_decay_s_1,input,s^-1,log10,Effective catalase and matrix neutralization,model prior range
+O2_consumption_s_1,input,s^-1,log10,Effective biofilm oxygen consumption,penetration-length prior
+glucose_consumption_s_1,input,s^-1,log10,Effective biofilm glucose consumption,penetration-length prior
+GOx_activity_multiplier,input,x,linear,GOx effective activity relative to V2 baseline,design variable
+carrier_depth_um,derived input,um,linear,Absolute carrier depth after applying thickness,calculated
+H_AUC_mean_mM_h,output,mM h,continuous,Mean two-hour H2O2 exposure in biofilm,simulation output
+H_AUC_max_mM_h,output,mM h,continuous,Maximum two-hour H2O2 exposure,simulation output
+H_AUC_fraction_ge_0.1,output,fraction,0-1,Biofilm fraction above assumed 0.1 mM h threshold,simulation proxy
+H_relative50_coverage,output,fraction,0-1,Fraction above half of scenario-specific maximum exposure,simulation output
+oxidative_exposure_proxy,output,fraction,0-1,Dimensionless comparative exposure score; not kill rate,model proxy
+hypoxic_fraction_baseline,output,fraction,0-1,Fraction below 0.06 mM O2 without carrier,simulation proxy
+hypoxic_fraction_after,output,fraction,0-1,Fraction below 0.06 mM O2 with GCO@AM,simulation proxy
+hypoxia_relief_points,output,fraction points,continuous,Baseline minus treated hypoxic fraction,simulation output
+glucose_at_carrier_mM,output,mM,continuous,Mean glucose over carrier source cells,simulation output
+glucose_fraction_ge_10mM,output,fraction,0-1,Biofilm fraction with glucose at least 10 mM,simulation output
+solver_all_converged,quality flag,-,binary,All four linear solves converged,numerical check
+solver_max_residual,quality flag,-,continuous,Largest relative linear residual,numerical check
+feasible_numeric_and_glucose,quality flag,-,binary,Numerically converged and carrier glucose at least 1 mM,screening rule

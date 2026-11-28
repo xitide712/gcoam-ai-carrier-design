@@ -1,0 +1,28 @@
+{
+  "completed_utc": "2026-10-04T14:55:37.018066+00:00",
+  "algorithm": "constraint-dominated NSGA-II",
+  "random_seed": 20260913,
+  "population_size": 320,
+  "generations": 100,
+  "surrogate_evaluations_approx": 64320,
+  "pareto_objectives": [
+    "maximize efficacy score: 50% normalized log GP H_AUC_mean + 50% XGBoost coverage",
+    "maximize oxygen-support score: 65% XGBoost hypoxia relief + 35% normalized log GP O2",
+    "minimize burden score: 55% normalized log source + 45% GP H2O2 peak-to-mean ratio"
+  ],
+  "feasible_final_population": 320,
+  "pareto_solutions": 320,
+  "representative_candidates": 6,
+  "v2_revalidation_jobs": 34,
+  "models": {
+    "smooth_outputs": "Gaussian process",
+    "threshold_outputs": "XGBoost",
+    "cross_check": "Random forest"
+  },
+  "constraints": {
+    "inside_applicability_domain": true,
+    "gp_glucose_lower95_min_mM": 6.0,
+    "gp_O2_lower95_min_mM": 0.12
+  },
+  "disclaimer": "Surrogate of V2 simulations; not wet-lab efficacy or safety evidence."
+}

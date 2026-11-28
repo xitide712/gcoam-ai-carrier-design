@@ -1,0 +1,98 @@
+[
+  {
+    "path": "CFU.opju",
+    "size_bytes": 71162,
+    "sha256": "6b039c5bba05656c74e8e0da2988b2b79d09c25e1f971f90078adb9b619636a5",
+    "signature_hex": "435059554120342e3336363820313738"
+  },
+  {
+    "path": "Elisa/il-10.opju",
+    "size_bytes": 71552,
+    "sha256": "be021849b64537cf90a41d3480000f7d0eb3d45e4cf8d5e36520b88b477917f5",
+    "signature_hex": "435059554120342e3334343520323030"
+  },
+  {
+    "path": "Elisa/il-6.opju",
+    "size_bytes": 72220,
+    "sha256": "c22a5d9a4962ddf5d59884c97a33e588d00fbc673d4c90e879bf69b2ea976b44",
+    "signature_hex": "435059554120342e3334343520323030"
+  },
+  {
+    "path": "Elisa/tgf.opju",
+    "size_bytes": 67587,
+    "sha256": "93bf7097a38f51553fae94596b9e8954d29559119398443e180db262209cabee",
+    "signature_hex": "435059554120342e3334343520323030"
+  },
+  {
+    "path": "Elisa/tnf.opju",
+    "size_bytes": 60741,
+    "sha256": "50afcbb47770140e84302e0b5dfe2ae34767171e699b7fe871aa10e5a31341d9",
+    "signature_hex": "435059554120342e3334343520323030"
+  },
+  {
+    "path": "Elisa/标曲.opju",
+    "size_bytes": 360991,
+    "sha256": "76c286318f680ff82fffb38f412d1a2fb15efea077a1ee35fff9c14095a3b2a7",
+    "signature_hex": "435059554120342e3334343520323030"
+  },
+  {
+    "path": "mtt.opju",
+    "size_bytes": 67417,
+    "sha256": "17a6b1ed339397277a4733e71d012ddb96c41d5719c6d837604d8001ac0b838a",
+    "signature_hex": "435059554120342e3334343520323030"
+  },
+  {
+    "path": "syto9定量.opju",
+    "size_bytes": 66730,
+    "sha256": "1d3706ad5ab14848b93be3cd1ebd6dc6fe800c3bc35e42aa917fb9646d77e0d2",
+    "signature_hex": "435059554120342e3336363820313738"
+  },
+  {
+    "path": "流式/C.pdf",
+    "size_bytes": 117092,
+    "sha256": "35f39b77d6d9979daf6ffc8fc2ab193f4b8df7cc253b50a31c830352e2959f96",
+    "signature_hex": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  {
+    "path": "流式/GC.pdf",
+    "size_bytes": 122037,
+    "sha256": "a4a436b4d98f2e267c1a8e670844c9d41b787b458eb28fdbef39f80be891b146",
+    "signature_hex": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  {
+    "path": "流式/GCO.pdf",
+    "size_bytes": 118628,
+    "sha256": "738e7b6b2560a75afab295be820ff23908f5bba1cf0c2ff7550535664325543a",
+    "signature_hex": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  {
+    "path": "流式/Q.pdf",
+    "size_bytes": 124964,
+    "sha256": "54a6022d3ca068d57d8f0833183ce21f78d96e1ed1696d9fdeffe18df94c8862",
+    "signature_hex": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  {
+    "path": "溶血.opju",
+    "size_bytes": 74189,
+    "sha256": "ad727b379564e0150066035f05fc30b34a224860225e97642fd0a0fd3821f585",
+    "signature_hex": "435059554120342e3334343520323030"
+  },
+  {
+    "path": "细胞靶向.opju",
+    "size_bytes": 39138,
+    "sha256": "60b82f0b04263f369011f8d45910e30f1abf876979fefc00c91ef2151de9e94a",
+    "signature_hex": "435059554120342e3334343520323030"
+  },
+  {
+    "path": "结晶紫定量.opju",
+    "size_bytes": 68365,
+    "sha256": "a70a791e027b18be24e4a119d4ffea38093f3912e28b3963694e36fc3e2bb18a",
+    "signature_hex": "435059554120342e3334343520323030"
+  },
+  {
+    "path": "补充数据.xlsx",
+    "size_bytes": 11377,
+    "sha256": "ef45e405c18c0f5d6174e288f552550d9c0f9319f1948b01cb04e04fe9c7d6c3",
+    "signature_hex": "504b030414000600080000002100e029"
+  }
+]

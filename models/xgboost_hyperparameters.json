@@ -1,0 +1,440 @@
+{
+  "H_AUC_mean_mM_h": {
+    "candidate_id": 1,
+    "num_boost_round": 696,
+    "parameters": {
+      "max_depth": 2,
+      "eta": 0.06,
+      "subsample": 0.9,
+      "colsample_bytree": 0.9,
+      "reg_lambda": 1.0
+    },
+    "outer_fold_selections": [
+      {
+        "candidate_id": 1,
+        "choice": {
+          "max_depth": 2,
+          "eta": 0.06,
+          "subsample": 0.9,
+          "colsample_bytree": 0.9,
+          "reg_lambda": 1.0
+        },
+        "best_iteration": 700,
+        "inner_rmse": 0.10427144985916781
+      },
+      {
+        "candidate_id": 7,
+        "choice": {
+          "max_depth": 2,
+          "eta": 0.08,
+          "subsample": 1.0,
+          "colsample_bytree": 1.0,
+          "reg_lambda": 3.0
+        },
+        "best_iteration": 699,
+        "inner_rmse": 0.110965829112013
+      },
+      {
+        "candidate_id": 1,
+        "choice": {
+          "max_depth": 2,
+          "eta": 0.06,
+          "subsample": 0.9,
+          "colsample_bytree": 0.9,
+          "reg_lambda": 1.0
+        },
+        "best_iteration": 696,
+        "inner_rmse": 0.10363352444949
+      },
+      {
+        "candidate_id": 1,
+        "choice": {
+          "max_depth": 2,
+          "eta": 0.06,
+          "subsample": 0.9,
+          "colsample_bytree": 0.9,
+          "reg_lambda": 1.0
+        },
+        "best_iteration": 534,
+        "inner_rmse": 0.1038847792890537
+      },
+      {
+        "candidate_id": 6,
+        "choice": {
+          "max_depth": 3,
+          "eta": 0.04,
+          "subsample": 1.0,
+          "colsample_bytree": 1.0,
+          "reg_lambda": 5.0
+        },
+        "best_iteration": 700,
+        "inner_rmse": 0.09316474235126229
+      }
+    ]
+  },
+  "H_AUC_max_mM_h": {
+    "candidate_id": 1,
+    "num_boost_round": 674,
+    "parameters": {
+      "max_depth": 2,
+      "eta": 0.06,
+      "subsample": 0.9,
+      "colsample_bytree": 0.9,
+      "reg_lambda": 1.0
+    },
+    "outer_fold_selections": [
+      {
+        "candidate_id": 0,
+        "choice": {
+          "max_depth": 2,
+          "eta": 0.03,
+          "subsample": 0.9,
+          "colsample_bytree": 0.9,
+          "reg_lambda": 1.0
+        },
+        "best_iteration": 671,
+        "inner_rmse": 0.10159132605639729
+      },
+      {
+        "candidate_id": 1,
+        "choice": {
+          "max_depth": 2,
+          "eta": 0.06,
+          "subsample": 0.9,
+          "colsample_bytree": 0.9,
+          "reg_lambda": 1.0
+        },
+        "best_iteration": 691,
+        "inner_rmse": 0.11742363582940406
+      },
+      {
+        "candidate_id": 1,
+        "choice": {
+          "max_depth": 2,
+          "eta": 0.06,
+          "subsample": 0.9,
+          "colsample_bytree": 0.9,
+          "reg_lambda": 1.0
+        },
+        "best_iteration": 657,
+        "inner_rmse": 0.10694776572571826
+      },
+      {
+        "candidate_id": 1,
+        "choice": {
+          "max_depth": 2,
+          "eta": 0.06,
+          "subsample": 0.9,
+          "colsample_bytree": 0.9,
+          "reg_lambda": 1.0
+        },
+        "best_iteration": 536,
+        "inner_rmse": 0.08707129813444017
+      },
+      {
+        "candidate_id": 1,
+        "choice": {
+          "max_depth": 2,
+          "eta": 0.06,
+          "subsample": 0.9,
+          "colsample_bytree": 0.9,
+          "reg_lambda": 1.0
+        },
+        "best_iteration": 693,
+        "inner_rmse": 0.08715792612057528
+      }
+    ]
+  },
+  "H_relative50_coverage": {
+    "candidate_id": 2,
+    "num_boost_round": 313,
+    "parameters": {
+      "max_depth": 3,
+      "eta": 0.03,
+      "subsample": 0.9,
+      "colsample_bytree": 0.9,
+      "reg_lambda": 1.0
+    },
+    "outer_fold_selections": [
+      {
+        "candidate_id": 7,
+        "choice": {
+          "max_depth": 2,
+          "eta": 0.08,
+          "subsample": 1.0,
+          "colsample_bytree": 1.0,
+          "reg_lambda": 3.0
+        },
+        "best_iteration": 413,
+        "inner_rmse": 0.46668381412265453
+      },
+      {
+        "candidate_id": 2,
+        "choice": {
+          "max_depth": 3,
+          "eta": 0.03,
+          "subsample": 0.9,
+          "colsample_bytree": 0.9,
+          "reg_lambda": 1.0
+        },
+        "best_iteration": 313,
+        "inner_rmse": 0.672426696924446
+      },
+      {
+        "candidate_id": 2,
+        "choice": {
+          "max_depth": 3,
+          "eta": 0.03,
+          "subsample": 0.9,
+          "colsample_bytree": 0.9,
+          "reg_lambda": 1.0
+        },
+        "best_iteration": 149,
+        "inner_rmse": 0.43688378984455006
+      },
+      {
+        "candidate_id": 5,
+        "choice": {
+          "max_depth": 4,
+          "eta": 0.06,
+          "subsample": 0.8,
+          "colsample_bytree": 0.9,
+          "reg_lambda": 3.0
+        },
+        "best_iteration": 121,
+        "inner_rmse": 0.4254535579544257
+      },
+      {
+        "candidate_id": 2,
+        "choice": {
+          "max_depth": 3,
+          "eta": 0.03,
+          "subsample": 0.9,
+          "colsample_bytree": 0.9,
+          "reg_lambda": 1.0
+        },
+        "best_iteration": 406,
+        "inner_rmse": 0.5906653019673503
+      }
+    ]
+  },
+  "O2_mean_after_mM": {
+    "candidate_id": 0,
+    "num_boost_round": 700,
+    "parameters": {
+      "max_depth": 2,
+      "eta": 0.03,
+      "subsample": 0.9,
+      "colsample_bytree": 0.9,
+      "reg_lambda": 1.0
+    },
+    "outer_fold_selections": [
+      {
+        "candidate_id": 0,
+        "choice": {
+          "max_depth": 2,
+          "eta": 0.03,
+          "subsample": 0.9,
+          "colsample_bytree": 0.9,
+          "reg_lambda": 1.0
+        },
+        "best_iteration": 700,
+        "inner_rmse": 0.09459266557973828
+      },
+      {
+        "candidate_id": 0,
+        "choice": {
+          "max_depth": 2,
+          "eta": 0.03,
+          "subsample": 0.9,
+          "colsample_bytree": 0.9,
+          "reg_lambda": 1.0
+        },
+        "best_iteration": 700,
+        "inner_rmse": 0.09175835667884505
+      },
+      {
+        "candidate_id": 7,
+        "choice": {
+          "max_depth": 2,
+          "eta": 0.08,
+          "subsample": 1.0,
+          "colsample_bytree": 1.0,
+          "reg_lambda": 3.0
+        },
+        "best_iteration": 700,
+        "inner_rmse": 0.0927755691288171
+      },
+      {
+        "candidate_id": 1,
+        "choice": {
+          "max_depth": 2,
+          "eta": 0.06,
+          "subsample": 0.9,
+          "colsample_bytree": 0.9,
+          "reg_lambda": 1.0
+        },
+        "best_iteration": 330,
+        "inner_rmse": 0.09255420968620354
+      },
+      {
+        "candidate_id": 1,
+        "choice": {
+          "max_depth": 2,
+          "eta": 0.06,
+          "subsample": 0.9,
+          "colsample_bytree": 0.9,
+          "reg_lambda": 1.0
+        },
+        "best_iteration": 571,
+        "inner_rmse": 0.10660983824480617
+      }
+    ]
+  },
+  "hypoxia_relief_points": {
+    "candidate_id": 6,
+    "num_boost_round": 142,
+    "parameters": {
+      "max_depth": 3,
+      "eta": 0.04,
+      "subsample": 1.0,
+      "colsample_bytree": 1.0,
+      "reg_lambda": 5.0
+    },
+    "outer_fold_selections": [
+      {
+        "candidate_id": 6,
+        "choice": {
+          "max_depth": 3,
+          "eta": 0.04,
+          "subsample": 1.0,
+          "colsample_bytree": 1.0,
+          "reg_lambda": 5.0
+        },
+        "best_iteration": 104,
+        "inner_rmse": 0.33055178084280995
+      },
+      {
+        "candidate_id": 4,
+        "choice": {
+          "max_depth": 4,
+          "eta": 0.03,
+          "subsample": 0.8,
+          "colsample_bytree": 0.9,
+          "reg_lambda": 3.0
+        },
+        "best_iteration": 196,
+        "inner_rmse": 0.34566432715357626
+      },
+      {
+        "candidate_id": 3,
+        "choice": {
+          "max_depth": 3,
+          "eta": 0.06,
+          "subsample": 0.9,
+          "colsample_bytree": 0.9,
+          "reg_lambda": 1.0
+        },
+        "best_iteration": 78,
+        "inner_rmse": 0.24077101609851825
+      },
+      {
+        "candidate_id": 1,
+        "choice": {
+          "max_depth": 2,
+          "eta": 0.06,
+          "subsample": 0.9,
+          "colsample_bytree": 0.9,
+          "reg_lambda": 1.0
+        },
+        "best_iteration": 241,
+        "inner_rmse": 0.4358890024258236
+      },
+      {
+        "candidate_id": 6,
+        "choice": {
+          "max_depth": 3,
+          "eta": 0.04,
+          "subsample": 1.0,
+          "colsample_bytree": 1.0,
+          "reg_lambda": 5.0
+        },
+        "best_iteration": 179,
+        "inner_rmse": 0.42140667000744364
+      }
+    ]
+  },
+  "glucose_at_carrier_mM": {
+    "candidate_id": 1,
+    "num_boost_round": 420,
+    "parameters": {
+      "max_depth": 2,
+      "eta": 0.06,
+      "subsample": 0.9,
+      "colsample_bytree": 0.9,
+      "reg_lambda": 1.0
+    },
+    "outer_fold_selections": [
+      {
+        "candidate_id": 1,
+        "choice": {
+          "max_depth": 2,
+          "eta": 0.06,
+          "subsample": 0.9,
+          "colsample_bytree": 0.9,
+          "reg_lambda": 1.0
+        },
+        "best_iteration": 521,
+        "inner_rmse": 0.16819876165056968
+      },
+      {
+        "candidate_id": 1,
+        "choice": {
+          "max_depth": 2,
+          "eta": 0.06,
+          "subsample": 0.9,
+          "colsample_bytree": 0.9,
+          "reg_lambda": 1.0
+        },
+        "best_iteration": 318,
+        "inner_rmse": 0.18433703526082135
+      },
+      {
+        "candidate_id": 3,
+        "choice": {
+          "max_depth": 3,
+          "eta": 0.06,
+          "subsample": 0.9,
+          "colsample_bytree": 0.9,
+          "reg_lambda": 1.0
+        },
+        "best_iteration": 700,
+        "inner_rmse": 0.2708285518488899
+      },
+      {
+        "candidate_id": 2,
+        "choice": {
+          "max_depth": 3,
+          "eta": 0.03,
+          "subsample": 0.9,
+          "colsample_bytree": 0.9,
+          "reg_lambda": 1.0
+        },
+        "best_iteration": 693,
+        "inner_rmse": 0.21978922724220643
+      },
+      {
+        "candidate_id": 2,
+        "choice": {
+          "max_depth": 3,
+          "eta": 0.03,
+          "subsample": 0.9,
+          "colsample_bytree": 0.9,
+          "reg_lambda": 1.0
+        },
+        "best_iteration": 700,
+        "inner_rmse": 0.21844319895992192
+      }
+    ]
+  }
+}

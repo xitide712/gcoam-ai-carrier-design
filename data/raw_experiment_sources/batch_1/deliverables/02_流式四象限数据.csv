@@ -1,0 +1,5 @@
+group,Q1_percent,Q2_percent,Q3_percent,Q4_percent,Q1_plus_Q2_percent,source_file,interpretation_status
+Control,0.93,1.41,0.74,96.9,2.34,流式/C.pdf,paper_confirms_Q1_plus_Q2_as_total_apoptosis
+GC@AM,1.27,18.4,1.53,78.8,19.67,流式/GC.pdf,paper_confirms_Q1_plus_Q2_as_total_apoptosis
+GCO@AM,0.93,2.92,0.68,95.5,3.85,流式/GCO.pdf,paper_confirms_Q1_plus_Q2_as_total_apoptosis
+Hypoxia,2.77,15.4,2.08,79.7,18.17,流式/Q.pdf,paper_confirms_Q1_plus_Q2_as_total_apoptosis

@@ -1,0 +1,9 @@
+{
+  "decision": "ACTIVE_LEARNING_AND_RETRAIN",
+  "valid_candidates": 6,
+  "metric_rows": 36,
+  "failed_metric_rows": 4,
+  "active_learning_metric_rows": 3,
+  "rules_version": "v1_frozen_before_external_validation",
+  "data_leakage_control": "evaluated against frozen predictions before any retraining"
+}

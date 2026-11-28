@@ -1,0 +1,8 @@
+{
+  "H_AUC_mean_mM_h": "Gaussian_process",
+  "H_AUC_max_mM_h": "Gaussian_process",
+  "H_relative50_coverage": "Random_forest",
+  "O2_mean_after_mM": "Gaussian_process",
+  "hypoxia_relief_points": "XGBoost",
+  "glucose_at_carrier_mM": "Gaussian_process"
+}

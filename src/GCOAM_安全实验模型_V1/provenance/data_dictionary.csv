@@ -1,0 +1,11 @@
+﻿file,field,meaning,unit,source
+hemolysis_raw.csv,absorbance,原始吸光度复孔值,a.u.,SRC-S14
+hemolysis_raw.csv,hemolysis_percent_source,Origin导出的逐复孔溶血率,%,SRC-S14
+hemolysis_model_results.csv,hemolysis_mean_pct,(样品-阴性)/(阳性-阴性)*100,%,derived from SRC-S14
+mtt_raw.csv,absorbance,MTT原始吸光度复孔值,a.u.,SRC-S13
+mtt_raw.csv,viability_percent_source,Origin导出的逐复孔细胞活力,%,SRC-S13
+mtt_model_results.csv,viability_recomputed_mean_pct,Origin导出细胞活力的均值,%,derived from SRC-S13
+elisa_raw.csv,value,细胞因子实验值；单位待确认,pending,SRC-S03--SRC-S06
+inflammation_model_results.csv,recovery_clipped_0_1,由缺氧向对照恢复的方向性得分,0--1,derived from SRC-S03--SRC-S06
+flow_quadrants.csv,q1_pct--q4_pct,流式四象限比例；不擅自赋予凋亡语义,%,SRC-S07--SRC-S10
+safety_summary.json,safety_score_v1,四模块加权证据分；不是临床风险概率,0--1,derived

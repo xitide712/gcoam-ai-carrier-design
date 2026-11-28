@@ -1,0 +1,14 @@
+﻿test,value,unit,H_AUC_mean_mM_h,H_AUC_ge_0.1_fraction,glucose_fraction_ge_10mM
+biofilm_thickness,20.0,um,7.119460349852212e-05,0.0,1.0
+biofilm_thickness,50.0,um,9.593478573812056e-05,0.0,0.705
+biofilm_thickness,100.0,um,8.842328644930875e-05,0.0,0.2275
+H2O2_decay,0.05,s^-1,0.00014314778424279708,0.0,
+H2O2_decay,0.5,s^-1,9.593478573812056e-05,0.0,
+H2O2_decay,1.0,s^-1,7.040452964214283e-05,0.0,
+H2O2_diffusion_ratio,0.3,-,0.00012237304866717638,0.0,
+H2O2_diffusion_ratio,0.5,-,9.593478573812056e-05,0.0,
+H2O2_diffusion_ratio,0.8,-,7.595289721723828e-05,0.0,
+effective_source_multiplier,1.0,x,7.367796731326622e-05,0.0,
+effective_source_multiplier,10.0,x,0.000736779673132662,0.0,
+effective_source_multiplier,100.0,x,0.007367796731326621,0.0,
+effective_source_multiplier,1000.0,x,0.07367796731326622,0.038,

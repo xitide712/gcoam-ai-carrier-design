@@ -1,0 +1,10 @@
+{
+  "completed_utc": "2026-09-13T01:56:16.040949+00:00",
+  "xgboost_version": "3.4.1",
+  "samples": 286,
+  "outer_folds": 5,
+  "inner_tuning": "deterministic 80/20 split inside each outer training fold",
+  "candidate_count": 8,
+  "targets": 6,
+  "final_models": 6
+}

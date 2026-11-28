@@ -1,0 +1,2 @@
+candidate_id,bacteria_cell_ratio,sa_ecoli_ratio,species_evidence,conjugation_evidence,n_replicates,raw_roi_available,receptor_verified,source_scope
+GCOAM_reference,11.6430706014,5.2046908316,1.00,0.90,3,1,0,reference_study_Transwell_plus_batch1_cell_targeting_OPJU_plus_batch2_S_aureus_E_coli_ROI_and_TIFF

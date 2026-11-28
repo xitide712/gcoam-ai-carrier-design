@@ -1,0 +1,2 @@
+﻿block_count,permutation_count,observed_mean_red_difference,one_sided_exact_p,null_95th_percentile,scope,limitation
+8.0,70.0,24.269861111111112,0.014285714285714285,16.381999228395063,exact_label_permutation_on_8_image_quadrant_blocks_using_mean_red,internal_image_separation_not_independent_biological_validation

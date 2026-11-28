@@ -1,0 +1,14 @@
+{
+  "completed_utc": "2026-09-13T02:13:34.103870+00:00",
+  "jobs": 34,
+  "nominal_candidates": 6,
+  "grid_comparison_rows": 24,
+  "perturbation_jobs": 24,
+  "all_converged": true,
+  "all_nonnegative": true,
+  "maximum_relative_residual": 9.977248109896915e-09,
+  "maximum_iterations": 2121,
+  "runtime_seconds": 85.90177273750305,
+  "external_validation_destination": "src/GCOAM_外部验证与闭环更新/data/final_pareto_v2_nominal_results.csv",
+  "training_data_unchanged": true
+}

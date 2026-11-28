@@ -1,0 +1,5 @@
+{
+  "distance_definition": "Euclidean distance in transformed standardized input space to nearest training sample",
+  "cv_distance_95th_percentile": 2.738231020056197,
+  "rule": "Flag new designs above this value as outside the empirical applicability domain"
+}
